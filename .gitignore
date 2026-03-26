@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Datenbank & große Datendateien (werden von run.py automatisch erzeugt/heruntergeladen)
+data/vokabel.db
+data/handedict.u8
+
+# Claude Code interne Dateien
+.claude/
+
+# macOS
+.DS_Store

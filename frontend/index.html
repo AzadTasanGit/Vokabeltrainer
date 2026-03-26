@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>汉语 Vokabeltrainer</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-left">
+      <span class="app-logo">汉语</span>
+      <span class="app-title">Vokabeltrainer</span>
+    </div>
+    <nav class="header-nav">
+      <a href="#/search" class="nav-link" data-route="/search">🔍 Suche</a>
+      <a href="#/vocab" class="nav-link" data-route="/vocab">📚 Vokabeln</a>
+      <a href="#/quiz" class="nav-link" data-route="/quiz">🎯 Üben</a>
+      <a href="#/radicals" class="nav-link" data-route="/radicals">🔑 Radikale</a>
+    </nav>
+    <div class="header-stats" id="header-stats"></div>
+  </header>
+
+  <main id="app" class="app-main"></main>
+
+  <!-- Detail Modal -->
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal" id="modal-content"></div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
